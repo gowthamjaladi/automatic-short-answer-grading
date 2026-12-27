@@ -1,0 +1,7 @@
+sentence-transformers
+spacy
+pandas
+openpyxl
+nltk
+streamlit
+scipy
