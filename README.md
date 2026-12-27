@@ -37,7 +37,7 @@ Feedback bands: 90%+ excellent, 70-89% good, 50-69% partially correct, below 50%
 ## Project structure
 
 ```
-asag/
+automatic-short-answer-grading/
 ├── data/
 │   ├── Question_data.csv                 # 114 questions (ID, text, type)
 │   ├── refstdcombined.csv                # ~4,000 student answers with human scores
